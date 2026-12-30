@@ -35,11 +35,11 @@ def rule(y):
 profile='https://github.com/priyangshu0626'
 blocks=[]
 def image(slug,alt,url=None):
-    tag=f'<img src="{slug}.svg" width="100%" alt="{escape(alt,quote=True)}">'
+    ext="gif" if slug in {"race","seat","genz","f1-analytics-os","reelshelf","f1-tracker"} else "svg"
+    tag=f'<img src="{slug}.{ext}" width="100%" alt="{escape(alt,quote=True)}">'
     blocks.append(f'<a href="{url}">{tag}</a>' if url else tag)
 
-image('grid','Priyangshu · Finance, data and software')
-image('pass','I study financial risk and SME IPOs. I build tools for F1 telemetry and saved reels.')
+image('race','Priyangshu · F1 cars racing across my GitHub contribution calendar')
 def heading(slug,name,detail):
     save(slug,100,title(34,65,name,44)+label(740,60,detail))
     image(slug,name)
@@ -57,10 +57,6 @@ for slug,name,lang,desc,art in [
     save(slug,188,label(38,43,lang,'#59dec9')+title(36,103,name+' ↗',48)+f'<text x="38" y="151" font-size="26">{desc}</text>'+art)
     image(slug,name+' · '+desc,profile+'/'+slug)
 
-save('research',320,title(38,62,'Research questions',42)+rule(89)+
-     label(40,139,'EQUITY MARKETS')+title(40,182,'How do SME IPOs perform on their first trading day?',32)+
-     label(40,239,'FINANCIAL FORECASTING','#59dec9')+title(40,281,'How well do past earnings predict the next quarter?',32))
-image('research','Research · SME IPO first-day returns and quarterly earnings forecasts')
 groups=[('Languages','Python   /   TypeScript   /   JavaScript'),('Web','React   /   Next.js   /   Flask'),('Analysis','pandas   /   NumPy   /   SciPy'),('Tools','Matplotlib   /   FastF1   /   Git')]
 save('stack',370,title(38,62,'Tech stack',42)+''.join(rule(90+i*67)+label(38,134+i*67,key.upper(),projects[i%3][4])+f'<text x="335" y="{134+i*67}" font-size="29">{value}</text>' for i,(key,value) in enumerate(groups)))
 image('stack',', '.join(stack))
