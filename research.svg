@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320">
+    <style>text{font-family:Arial,sans-serif;fill:#fff8eb}.label{font-family:monospace;letter-spacing:1px;fill:currentColor}@media(prefers-reduced-motion:no-preference){
+    .trace{animation:race 4s linear infinite}@keyframes race{to{stroke-dashoffset:-600}}
+    .float{animation:lift 3s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-20px)}}
+    .bar{animation:grow 2s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes grow{to{transform:scaleY(.45)}}
+    }</style>
+    <rect width="1100" height="320" rx="18" fill="#090f19"/><text x="38" y="62" font-size="42" font-weight="bold">Research questions</text><path d="M38 89H1062" stroke="#344352"/><text class="label" color="#d3ff53" x="40" y="139" font-size="20">EQUITY MARKETS</text><text x="40" y="182" font-size="32" font-weight="bold">How do SME IPOs perform on their first trading day?</text><text class="label" color="#59dec9" x="40" y="239" font-size="20">FINANCIAL FORECASTING</text><text x="40" y="281" font-size="32" font-weight="bold">How well do past earnings predict the next quarter?</text></svg>

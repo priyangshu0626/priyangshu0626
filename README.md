@@ -1,23 +1,23 @@
-[![Priyangshu · Finance, data and software](grid.svg)](https://priyangshu0626.github.io/priyangshu0626/)
+<img src="grid.svg" width="100%" alt="Priyangshu · Finance, data and software">
 
-![Profile · Financial risk, SME IPOs and race telemetry](pass.svg)
+<img src="pass.svg" width="100%" alt="I study financial risk and SME IPOs. I build tools for F1 telemetry and saved reels.">
 
-![9 public repositories, 0 stars, 0 forks, 4 primary languages](stats.svg)
+<img src="garage.svg" width="100%" alt="Selected projects">
 
-### Selected projects
+<a href="https://github.com/priyangshu0626/f1-analytics-os"><img src="f1-analytics-os.svg" width="100%" alt="F1 Analytics OS · Explore race telemetry and compare laps."></a>
 
-[![F1 Analytics OS · Explore race telemetry and compare laps.](f1-analytics-os.svg)](https://github.com/priyangshu0626/f1-analytics-os)
+<a href="https://github.com/priyangshu0626/reelshelf"><img src="reelshelf.svg" width="100%" alt="ReelShelf · Search saved reels by movie, recipe or site."></a>
 
-[![ReelShelf · Search saved reels by movie, recipe or site.](reelshelf.svg)](https://github.com/priyangshu0626/reelshelf)
+<a href="https://github.com/priyangshu0626/f1-tracker"><img src="f1-tracker.svg" width="100%" alt="F1 Tracker · Track Formula 1 data with Python."></a>
 
-[![F1 Tracker · Track Formula 1 data with Python.](f1-tracker.svg)](https://github.com/priyangshu0626/f1-tracker)
+<a href="https://github.com/priyangshu0626/seat"><img src="seat.svg" width="100%" alt="Seat Planner · Rotate five people through 120 seat arrangements."></a>
 
-### Tech stack
+<a href="https://github.com/priyangshu0626/genz"><img src="genz.svg" width="100%" alt="Bridgify · Translate between Gen Z slang and office English."></a>
 
-![TypeScript, JavaScript, Python, React, Next.js, Flask, pandas, NumPy, SciPy, Matplotlib, FastF1, Git](stack.svg)
+<img src="research.svg" width="100%" alt="Research · SME IPO first-day returns and quarterly earnings forecasts">
 
-### Research interests
+<img src="stack.svg" width="100%" alt="TypeScript, JavaScript, Python, React, Next.js, Flask, pandas, NumPy, SciPy, Matplotlib, FastF1, Git">
 
-I’m interested in two questions. How do SME IPOs perform on their first day of trading? And how much can past quarterly results tell us about a company’s next quarter?
+<a href="https://github.com/priyangshu0626?tab=repositories"><img src="stats.svg" width="100%" alt="9 public repos, 16 merged prs, 0 stars, 0 forks · HTML: 2, TypeScript: 2, Python: 2, JavaScript: 3"></a>
 
-[Explore my repositories ↗](https://github.com/priyangshu0626?tab=repositories)
+<a href="https://github.com/priyangshu0626?tab=repositories"><img src="finish.svg" width="100%" alt="Explore all repositories"></a>

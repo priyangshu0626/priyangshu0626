@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="100" viewBox="0 0 1100 100">
+    <style>text{font-family:Arial,sans-serif;fill:#fff8eb}.label{font-family:monospace;letter-spacing:1px;fill:currentColor}@media(prefers-reduced-motion:no-preference){
+    .trace{animation:race 4s linear infinite}@keyframes race{to{stroke-dashoffset:-600}}
+    .float{animation:lift 3s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-20px)}}
+    .bar{animation:grow 2s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes grow{to{transform:scaleY(.45)}}
+    }</style>
+    <rect width="1100" height="100" rx="18" fill="#090f19"/><text x="34" y="65" font-size="44" font-weight="bold">Selected projects</text><text class="label" color="#d3ff53" x="740" y="60" font-size="20">SOURCE CODE   ↗</text></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="188" viewBox="0 0 1100 188">
+    <style>text{font-family:Arial,sans-serif;fill:#fff8eb}.label{font-family:monospace;letter-spacing:1px;fill:currentColor}@media(prefers-reduced-motion:no-preference){
+    .trace{animation:race 4s linear infinite}@keyframes race{to{stroke-dashoffset:-600}}
+    .float{animation:lift 3s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-20px)}}
+    .bar{animation:grow 2s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes grow{to{transform:scaleY(.45)}}
+    }</style>
+    <rect width="1100" height="188" rx="18" fill="#090f19"/><text class="label" color="#59dec9" x="38" y="43" font-size="20">JAVASCRIPT</text><text x="36" y="103" font-size="48" font-weight="bold">Seat Planner ↗</text><text x="38" y="151" font-size="26">Rotate five people through 120 seat arrangements.</text><circle cx="916" cy="94" r="19" fill="#be9aff" opacity="1.0"/><circle cx="870" cy="156" r="19" fill="#be9aff" opacity="0.85"/><circle cx="797" cy="132" r="19" fill="#be9aff" opacity="0.7"/><circle cx="797" cy="56" r="19" fill="#be9aff" opacity="0.55"/><circle cx="870" cy="32" r="19" fill="#be9aff" opacity="0.4"/></svg>
