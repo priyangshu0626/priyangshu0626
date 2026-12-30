@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="146" viewBox="0 0 1100 146">
+    <style>text{font-family:Arial,sans-serif;fill:#fff8eb}.label{font-family:monospace;letter-spacing:2px;fill:currentColor}@media(prefers-reduced-motion:no-preference){
+    .trace{animation:race 4s linear infinite}@keyframes race{to{stroke-dashoffset:-600}}
+    .float{animation:lift 3s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-20px)}}
+    .bar{animation:grow 2s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes grow{to{transform:scaleY(.45)}}
+    }</style>
+    <rect width="1100" height="146" rx="18" fill="#101221"/><g transform="translate(44 0)" color="#ff8968"><text y="77" font-size="60" font-weight="bold">9</text><text class="label" y="116" font-size="18">PUBLIC REPOS</text></g><g transform="translate(312 0)" color="#ff8968"><text y="77" font-size="60" font-weight="bold">0</text><text class="label" y="116" font-size="18">STARS EARNED</text></g><g transform="translate(580 0)" color="#ff8968"><text y="77" font-size="60" font-weight="bold">0</text><text class="label" y="116" font-size="18">FORKS RECEIVED</text></g><g transform="translate(848 0)" color="#ff8968"><text y="77" font-size="60" font-weight="bold">4</text><text class="label" y="116" font-size="18">MAIN LANGUAGES</text></g></svg>

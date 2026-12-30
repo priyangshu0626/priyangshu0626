@@ -2,13 +2,21 @@
 
 I study how companies manage financial risk and build tools for exploring data. Outside finance, I like digging into Formula 1 telemetry and finding ways to make my saved reels searchable.
 
+### GitHub stats
+
+![Public repositories, stars, forks and primary languages](stats.svg)
+
 ### Selected projects
 
-| Project | What you can do | Language |
-| :--- | :--- | :--- |
-| [**F1 Analytics OS**](https://github.com/priyangshu0626/f1-analytics-os) | Explore race telemetry in an interactive dashboard. | TypeScript |
-| [**ReelShelf**](https://github.com/priyangshu0626/reelshelf) | Search saved Instagram reels for a recipe, movie or website. Imports stay in your browser. | JavaScript |
-| [**F1 Tracker**](https://github.com/priyangshu0626/f1-tracker) | Follow Formula 1 data with Python. | Python |
+[![F1 Analytics OS · Explore race telemetry and compare laps.](f1-analytics-os.svg)](https://github.com/priyangshu0626/f1-analytics-os)
+
+[![ReelShelf · Search saved reels by movie, recipe or site.](reelshelf.svg)](https://github.com/priyangshu0626/reelshelf)
+
+[![F1 Tracker · Track Formula 1 data with Python.](f1-tracker.svg)](https://github.com/priyangshu0626/f1-tracker)
+
+### Tech stack
+
+![TypeScript, JavaScript, Python, React, Next.js, Flask, pandas, NumPy, SciPy, Matplotlib, FastF1, Git](stack.svg)
 
 ### Research interests
 
