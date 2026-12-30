@@ -4,7 +4,7 @@ I study how companies manage financial risk and build tools for exploring data. 
 
 ### GitHub stats
 
-![Public repositories, stars, forks and primary languages](stats.svg)
+![9 public repositories, 0 stars, 0 forks, 4 primary languages](stats.svg)
 
 ### Selected projects
 

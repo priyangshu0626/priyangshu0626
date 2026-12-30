@@ -14,7 +14,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          git add stats.svg
+          git add stats.svg README.md
           if ! git diff --cached --quiet; then
             git -c user."name=github-actions[bot]" -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh GitHub stats"
             git push
