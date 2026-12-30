@@ -1,4 +1,4 @@
-![Priyangshu · Finance, data and software](grid.svg)
+[![Priyangshu · Finance, data and software](grid.svg)](https://priyangshu0626.github.io/priyangshu0626/)
 
 ![Profile · Financial risk, SME IPOs and race telemetry](pass.svg)
 

@@ -14,7 +14,7 @@ projects=[
 ('reelshelf','ReelShelf','JAVASCRIPT','Search saved reels by movie, recipe or site.','#be9aff',''.join(f'<g transform="translate({745+i*95} 40)"><g class="float" style="animation-delay:-{i}s"><rect width="79" height="110" rx="12" fill="currentColor" opacity="{.35+.3*i}"/><path d="M31 40l24 15-24 15Z" fill="#090f19"/></g></g>' for i in range(3))),
 ('f1-tracker','F1 Tracker','PYTHON   /   FASTF1','Track Formula 1 data with Python.','#59dec9',''.join(f'<rect class="bar" style="animation-delay:-{i*.32}s" x="{730+i*22}" y="{90-h}" width="14" height="{2*h}" rx="6" fill="currentColor"/>' for i,h in enumerate([8,21,15,39,55,28,16,31,62,43,23,35,18,11])))]
 readme=Path('README.md')
-intro='![Priyangshu · Finance, data and software](grid.svg)\n\n![Profile · Financial risk, SME IPOs and race telemetry](pass.svg)\n\n'
+intro='[![Priyangshu · Finance, data and software](grid.svg)](https://priyangshu0626.github.io/priyangshu0626/)\n\n![Profile · Financial risk, SME IPOs and race telemetry](pass.svg)\n\n'
 research=readme.read_text().split('### Research interests')[-1]
 cards=''
 for slug,title,lang,desc,color,art in projects:
