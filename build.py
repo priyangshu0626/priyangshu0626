@@ -28,4 +28,5 @@ if os.getenv('GH_TOKEN'):
 repos=json.load(urllib.request.urlopen(req))
 values=[len(repos),sum(r['stargazers_count'] for r in repos),sum(r['forks_count'] for r in repos),len(set(r['language'] for r in repos if r['language']))]
 save('stats',146,''.join(f'<g transform="translate({44+i*268} 0)" color="#ff8968"><text y="77" font-size="60" font-weight="bold">{value}</text><text class="label" y="116" font-size="18">{label}</text></g>' for i,(label,value) in enumerate(zip(['PUBLIC REPOS','STARS EARNED','FORKS RECEIVED','MAIN LANGUAGES'],values))))
-readme.write_text(intro+'### GitHub stats\n\n![Public repositories, stars, forks and primary languages](stats.svg)\n\n### Selected projects\n\n'+cards+'### Tech stack\n\n!['+', '.join(stack)+'](stack.svg)\n\n### Research interests'+research)
+summary = f"{values[0]} public repositories, {values[1]} stars, {values[2]} forks, {values[3]} primary languages"
+readme.write_text(intro+'### GitHub stats\n\n!['+summary+'](stats.svg)\n\n### Selected projects\n\n'+cards+'### Tech stack\n\n!['+', '.join(stack)+'](stack.svg)\n\n### Research interests'+research)
