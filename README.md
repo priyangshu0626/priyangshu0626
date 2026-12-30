@@ -1,8 +1,6 @@
 ![Priyangshu · Finance, data and software](grid.svg)
 
-I study how companies manage financial risk and build tools for exploring data. Outside finance, I like digging into Formula 1 telemetry and finding ways to make my saved reels searchable.
-
-### GitHub stats
+![Profile · Financial risk, SME IPOs and race telemetry](pass.svg)
 
 ![9 public repositories, 0 stars, 0 forks, 4 primary languages](stats.svg)
 

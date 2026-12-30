@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210">
+    <style>text{font-family:Arial,sans-serif;fill:#fff8eb}.label{font-family:monospace;letter-spacing:2px;fill:currentColor}@media(prefers-reduced-motion:no-preference){
+    .trace{animation:race 4s linear infinite}@keyframes race{to{stroke-dashoffset:-600}}
+    .float{animation:lift 3s ease-in-out infinite alternate}@keyframes lift{to{transform:translateY(-20px)}}
+    .bar{animation:grow 2s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}@keyframes grow{to{transform:scaleY(.45)}}
+    }</style>
+    <rect width="1100" height="210" rx="18" fill="#090f19"/><path stroke="#53606c" stroke-dasharray="6 6" d="M248 0V210"/><g color="#d3ff53"><text class="label" x="35" y="47" font-size="18">PADDOCK PASS</text><text x="30" y="142" font-weight="bold" font-style="italic" font-size="93">26</text><text class="label" x="35" y="179" font-size="16">ANALYTICS</text>
+<text x="290" y="63" font-size="30" font-weight="bold">I study financial risk and SME IPOs.</text><text x="290" y="112" font-size="26">I build tools to compare F1 laps, explore telemetry</text><text x="290" y="149" font-size="26">and find that one recipe I saved on Instagram.</text></g></svg>
