@@ -14,6 +14,6 @@
 
 <img src="stack.svg" width="100%" alt="TypeScript, JavaScript, Python, React, Next.js, Flask, pandas, NumPy, SciPy, Matplotlib, FastF1, Git">
 
-<a href="https://github.com/priyangshu0626?tab=repositories"><img src="stats.svg" width="100%" alt="9 public repos, 16 merged prs, 0 stars, 0 forks · HTML: 2, TypeScript: 2, Python: 2, JavaScript: 3"></a>
+<a href="https://github.com/priyangshu0626?tab=repositories"><img src="stats.svg" width="100%" alt="10 public repos, 16 merged prs, 0 stars, 0 forks · HTML: 3, TypeScript: 2, Python: 2, JavaScript: 3"></a>
 
 <a href="https://github.com/priyangshu0626?tab=repositories"><img src="finish.svg" width="100%" alt="Explore all repositories"></a>
