@@ -35,7 +35,7 @@ def rule(y):
 profile='https://github.com/priyangshu0626'
 blocks=[]
 def image(slug,alt,url=None):
-    ext="gif" if slug in {"race","seat","genz","f1-analytics-os","reelshelf","f1-tracker"} else "svg"
+    ext="gif" if slug in {"race","bloom-public","seat","genz","f1-analytics-os","reelshelf","f1-tracker"} else "svg"
     tag=f'<img src="{slug}.{ext}" width="100%" alt="{escape(alt,quote=True)}">'
     blocks.append(f'<a href="{url}">{tag}</a>' if url else tag)
 
@@ -45,6 +45,7 @@ def heading(slug,name,detail):
     image(slug,name)
 
 heading('garage','Selected projects','SOURCE CODE   ↗')
+image("bloom-public","Bloom · Plan tasks, run focus timers and grow a habit garden.",profile+"/bloom-public")
 for slug,name,lang,desc,color,art in projects:
     save(slug,188,label(38,43,lang,color)+title(36,103,name+' ↗',48)+
          f'<text x="38" y="151" font-size="27">{desc}</text>'+art)

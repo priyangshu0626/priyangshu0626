@@ -2,6 +2,8 @@
 
 <img src="garage.svg" width="100%" alt="Selected projects">
 
+<a href="https://github.com/priyangshu0626/bloom-public"><img src="bloom-public.gif" width="100%" alt="Bloom · Plan tasks, run focus timers and grow a habit garden."></a>
+
 <a href="https://github.com/priyangshu0626/f1-analytics-os"><img src="f1-analytics-os.gif" width="100%" alt="F1 Analytics OS · Explore race telemetry and compare laps."></a>
 
 <a href="https://github.com/priyangshu0626/reelshelf"><img src="reelshelf.gif" width="100%" alt="ReelShelf · Search saved reels by movie, recipe or site."></a>
